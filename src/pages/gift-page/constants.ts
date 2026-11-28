@@ -1,4 +1,5 @@
 import type { ComponentType } from "react";
+import { DayFive } from "./components/day-five/DayFive";
 import { DayFour } from "./components/day-four/DayFour";
 import { DayOne } from "./components/day-one/DayOne";
 import { DayThree } from "./components/day-three/DayThree";
@@ -10,4 +11,5 @@ export const GIFT_DAY_VIEWS: Partial<Record<number, ComponentType<{ day: AdventD
   2: DayTwo,
   3: DayThree,
   4: DayFour,
+  5: DayFive,
 }
