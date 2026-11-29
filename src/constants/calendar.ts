@@ -13,7 +13,7 @@ export const ADVENT_DAYS: AdventDay[] = [
   { day: 10, openDate: '2026-12-26', title: 'Тропический десант' },
   { day: 11, openDate: '2026-12-27', title: 'Тепло и сладко' },
   { day: 12, openDate: '2026-12-28', title: 'Красота в деталях' },
-  { day: 13, openDate: '2026-12-29', title: 'Дед Мороз и храбрость' },
+  { day: 13, openDate: '2026-12-29', title: 'Шоколад и храбрость' },
   { day: 14, openDate: '2026-12-30', title: 'Пушистые гангстеры' },
   { day: 15, openDate: '2026-12-31', title: 'Новогодний набор' },
 ]
