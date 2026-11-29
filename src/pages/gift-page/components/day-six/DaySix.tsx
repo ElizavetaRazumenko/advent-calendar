@@ -1,9 +1,9 @@
 import { DayHero } from 'src/components/common/day-hero/DayHero.tsx'
+import { KitCard } from 'src/components/common/kit-card/KitCard.tsx'
 import { LetterCard } from 'src/components/common/letter-card/LetterCard.tsx'
 import { PracticeCard } from 'src/components/common/practice-card/PracticeCard.tsx'
 import { formatOpenLabel } from 'src/helpers/dates.ts'
 import type { AdventDay } from 'src/types/main.ts'
-import { KitCard } from './components/kit-card/KitCard.tsx'
 import {
   DAY_SIX_KIT_ITEMS,
   DAY_SIX_KIT_TITLE,

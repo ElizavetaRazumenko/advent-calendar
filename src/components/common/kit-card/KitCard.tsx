@@ -1,4 +1,4 @@
-import type { KitItem } from './types.ts'
+import type { KitItem } from 'src/types/kit.ts'
 
 type Props = {
   title: string

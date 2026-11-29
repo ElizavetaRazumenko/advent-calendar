@@ -1,4 +1,4 @@
-import type { KitItem } from './components/kit-card/types.ts'
+import type { KitItem } from 'src/types/kit.ts'
 
 export const DAY_SIX_LETTER = 'Солнце зимой можно подержать. Лето — съесть.'
 
