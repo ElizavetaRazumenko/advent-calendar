@@ -3,6 +3,7 @@ import { DayEight } from "./components/day-eight/DayEight";
 import { DayEleven } from "./components/day-eleven/DayEleven";
 import { DayFive } from "./components/day-five/DayFive";
 import { DayFour } from "./components/day-four/DayFour";
+import { DayFourteen } from "./components/day-fourteen/DayFourteen";
 import { DayNine } from "./components/day-nine/DayNine";
 import { DayOne } from "./components/day-one/DayOne";
 import { DaySeven } from "./components/day-seven/DaySeven";
@@ -28,4 +29,5 @@ export const GIFT_DAY_VIEWS: Partial<Record<number, ComponentType<{ day: AdventD
   11: DayEleven,
   12: DayTwelve,
   13: DayThirteen,
+  14: DayFourteen,
 }
