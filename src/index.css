@@ -53,3 +53,53 @@ body {
     display: none;
   }
 }
+
+@keyframes photo-reel {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.photo-reel-viewport {
+  overflow: hidden;
+}
+
+.photo-reel {
+  display: flex;
+  width: max-content;
+  animation: photo-reel 70s linear infinite;
+}
+
+.photo-reel.is-paused {
+  animation-play-state: paused;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .photo-reel-card:hover .photo-reel {
+    animation-play-state: paused;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-reel-viewport {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+
+  .photo-reel {
+    animation: none;
+  }
+
+  .photo-reel-item {
+    scroll-snap-align: start;
+  }
+
+  .photo-reel-copy,
+  .photo-reel-toggle {
+    display: none;
+  }
+}
