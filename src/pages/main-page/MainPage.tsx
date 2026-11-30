@@ -1,8 +1,8 @@
 import { Snowfall } from 'src/components/common/snowfall/Snowfall.tsx'
 import { ADVENT_DAYS } from 'src/constants/calendar.ts'
+import { getAdventDayStatus } from 'src/helpers/dates.ts'
 import { CalendarCard } from './components/calendar-card/CalendarCard.tsx'
 import { MAIN_SUBTITLE, MAIN_TITLE } from './constants.ts'
-import { getAdventDayStatus } from './helpers.ts'
 
 export const MainPage = () => {
   return (
